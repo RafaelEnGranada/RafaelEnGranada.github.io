@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rafael B. · Ingeniero de IA junior · Cloud & DevOps</title>
+<meta name="description" content="Rafael B., ingeniero de software junior en Granada especializado en IA, Cloud y DevOps. Asistente inteligente con Python, LLMs y MCP para monitorizar dispositivos IoT, optimizar el consumo energético y generar alertas de seguridad.">
+<meta property="og:title" content="Rafael B. · Ingeniero de IA junior">
+<meta property="og:description" content="Python · LLMs · MCP · n8n · Docker · Cloud Firestore">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%237c6cf5'/><text x='16' y='23' font-size='20' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'>R</text></svg>">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Rafael B.",
+  "jobTitle": "Ingeniero de IA junior",
+  "address": { "@type": "PostalAddress", "addressLocality": "Granada", "addressCountry": "ES" },
+  "sameAs": ["https://github.com/RafaelEnGranada", "https://www.linkedin.com/in/rafael-bahij"],
+  "knowsAbout": ["Inteligencia artificial", "LLM", "Model Context Protocol", "Python", "n8n", "Docker", "Cloud Firestore", "Home Assistant", "IoT"]
+}
+</script>
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem("theme");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  })();
+</script>
+<style>
+  :root, [data-theme="dark"] {
+    --bg: #0d1018; --surface: #161a25; --border: #262c3d;
+    --text: #e7e9ee; --muted: #a1a7b3; --accent: #8b7cff; --accent-2: #a78bfa;
+    --chip: rgba(139,124,255,.14);
+  }
+  [data-theme="light"] {
+    --bg: #f6f7fb; --surface: #ffffff; --border: #e2e5ee;
+    --text: #1b1f2a; --muted: #5b6272; --accent: #6354e0; --accent-2: #7c6cf5;
+    --chip: rgba(99,84,224,.10);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.65;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 22px; }
+
+  header.nav {
+    position: sticky; top: 0; z-index: 10; backdrop-filter: blur(10px);
+    background: color-mix(in srgb, var(--bg) 82%, transparent);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 58px; gap: 12px; }
+  .nav .brand { font-weight: 700; color: var(--text); }
+  .nav nav { display: flex; gap: 18px; font-size: .92rem; }
+  .nav nav a { color: var(--muted); }
+  .nav nav a:hover { color: var(--text); text-decoration: none; }
+  .tools button {
+    background: var(--surface); color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 5px 10px; font-size: .82rem; cursor: pointer;
+  }
+  .tools button:hover { border-color: var(--accent); }
+  @media (max-width: 680px) { .nav nav { display: none; } }
+
+  .hero { padding: 84px 0 56px; }
+  .hero h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); line-height: 1.1; margin-bottom: 8px; letter-spacing: -.02em; }
+  .grad { background: linear-gradient(135deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .hero .role { font-size: 1.25rem; color: var(--muted); margin-bottom: 20px; }
+  .hero p.lead { font-size: 1.05rem; color: var(--muted); max-width: 680px; margin-bottom: 12px; }
+  .hero p.lead strong { color: var(--text); }
+  .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+  .btn {
+    display: inline-block; padding: 10px 18px; border-radius: 10px; font-weight: 600; font-size: .95rem;
+    border: 1px solid var(--border); color: var(--text); background: var(--surface);
+  }
+  .btn:hover { border-color: var(--accent); text-decoration: none; }
+  .btn.primary { background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #fff; border: none; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0; }
+  .chip { background: var(--chip); color: var(--accent); border-radius: 999px; padding: 3px 12px; font-size: .84rem; font-weight: 600; }
+
+  section { padding: 44px 0; border-top: 1px solid var(--border); }
+  section h2 { font-size: 1.5rem; margin-bottom: 22px; letter-spacing: -.01em; }
+  .card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+    padding: 24px; margin-bottom: 18px;
+  }
+  .card h3 { font-size: 1.15rem; margin-bottom: 4px; }
+  .card .sub { color: var(--muted); font-size: .93rem; margin-bottom: 12px; }
+  .card ul { list-style: none; }
+  .card li { position: relative; padding-left: 22px; margin-bottom: 9px; }
+  .card li::before { content: "▸"; position: absolute; left: 0; color: var(--accent); }
+  .card li strong { color: var(--text); }
+  .card .note { margin-top: 12px; font-size: .86rem; color: var(--muted); }
+  .badge { display: inline-block; font-size: .75rem; padding: 2px 10px; border-radius: 999px; background: var(--chip); color: var(--accent); font-weight: 600; margin-bottom: 8px; }
+  .job { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: baseline; }
+  .job .when { color: var(--muted); font-size: .88rem; }
+
+  .about p { color: var(--muted); max-width: 700px; margin-bottom: 12px; }
+  .about p strong { color: var(--text); }
+
+  .stack { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+  .stack .card { margin: 0; padding: 18px; }
+  .stack h3 { font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); margin-bottom: 8px; }
+
+  footer { padding: 40px 0 60px; border-top: 1px solid var(--border); color: var(--muted); font-size: .9rem; }
+  footer h2 { color: var(--text); font-size: 1.5rem; margin-bottom: 8px; }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Rafael B.</a>
+    <nav>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#proyecto">Proyecto</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#stack">Stack</a>
+      <a href="#formacion">Formación</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="tools"><button id="theme" type="button" aria-label="Cambiar tema">◐</button></div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <h1>Hola, soy <span class="grad">Rafael</span></h1>
+    <p class="role">Ingeniero de IA junior · Cloud &amp; DevOps</p>
+    <p class="lead">
+      Ingeniero de software con formación especializada en Desarrollo de Software e IoT.
+      He desarrollado un <strong>asistente inteligente basado en Python, LLMs y MCP</strong> capaz de razonar sobre el contexto del hogar, monitorizar dispositivos IoT, optimizar el consumo energético y avisar al usuario mediante Telegram.
+    </p>
+    <p class="lead">
+      Actualmente curso el <strong>Máster en Inteligencia Artificial, Cloud Computing &amp; DevOps</strong> en PontIA y busco una oportunidad profesional junior en el ámbito de la IA y las tecnologías Cloud.
+    </p>
+    <div class="btns">
+      <a class="btn primary" href="https://github.com/RafaelEnGranada" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/rafael-bahij" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="mailto:RafaelCorreoGR@proton.me">Contacto</a>
+    </div>
+    <div class="chips">
+      <span class="chip">Python</span><span class="chip">LLMs</span><span class="chip">MCP</span><span class="chip">n8n</span><span class="chip">Docker</span><span class="chip">Cloud Firestore</span>
+    </div>
+  </div>
+
+  <section id="sobre-mi" class="about">
+    <div class="wrap">
+      <h2>Sobre mí</h2>
+      <p>Soy de <strong>Granada</strong>. Tengo el <strong>Máster en Desarrollo de Software</strong> por la Universidad de Granada (especialidad en IoT, nota 8,13/10) y el Grado en Informática y Matemáticas por la Universidad Hassan II.</p>
+      <p>Mi trabajo final de máster fue un agente de IA que razona sobre el contexto de un hogar, con sus sensores, su calendario y el precio de la luz, y propone acciones al usuario en Telegram. Antes trabajé en soporte técnico de redes y hardware (TELUS y Dell) y como desarrollador web en prácticas.</p>
+      <p>Hablo francés (nativo), español (C1), inglés (C1) y alemán (B1, cursando B2).</p>
+    </div>
+  </section>
+
+  <section id="proyecto">
+    <div class="wrap">
+      <h2>Proyecto principal</h2>
+      <article class="card">
+        <span class="badge">Trabajo final de máster · 10/2025 – 09/2026</span>
+        <h3>Asistente inteligente para la optimización energética y la seguridad del hogar</h3>
+        <p class="sub">Telegram ⇄ n8n ⇄ servidor MCP (Python) ⇄ Home Assistant, con Cloud Firestore</p>
+        <ul>
+          <li><strong>Servidor MCP en Python con 26 herramientas</strong> que conecta agentes de IA (LLMs) con los dispositivos y sensores de Home Assistant, con el perfil del hogar, el calendario del usuario y el análisis de facturas eléctricas (n8n y Cloud Firestore).</li>
+          <li><strong>Razona sobre el contexto del hogar antes de proponer nada</strong>: temperatura, estado de los dispositivos, perfil del hogar y calendario. Explica su propuesta en lenguaje natural y el usuario confirma con Sí/No antes de cada acción.</li>
+          <li><strong>Decide con el precio de la luz de cada hora</strong> (API de ESIOS, de Red Eléctrica) para elegir el mejor momento de consumo, logrando <strong>reducir el consumo hasta un 30 %</strong>.</li>
+          <li><strong>Detecta situaciones anómalas y pregunta al usuario</strong> por Telegram, además de enviar alertas de seguridad en tiempo real.</li>
+        </ul>
+        <p class="note"><strong>Ejemplo:</strong> si ve en tu calendario un viaje y sabe que tu mascota se queda en casa, propone encender el aire media hora antes, cuando la luz es barata. Si el aire lleva rato encendido y la temperatura no baja, te pregunta si hay una ventana abierta o si el equipo falla.</p>
+        <p class="note">La demo funciona sobre entidades simuladas en Home Assistant.</p>
+        <div class="btns">
+          <a class="btn primary" href="https://github.com/RafaelEnGranada/TFM_IA_Energia" target="_blank" rel="noopener">Ver código en GitHub</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="experiencia">
+    <div class="wrap">
+      <h2>Experiencia previa</h2>
+
+      <article class="card">
+        <div class="job"><h3>Técnico de soporte de telecomunicaciones · TELUS</h3><span class="when">09/2023 – 07/2024 · Casablanca</span></div>
+        <ul>
+          <li>Diagnóstico y resolución de incidencias de redes móviles, conectividad LTE/5G y servicios de telecomunicaciones.</li>
+          <li>Satisfacción de cliente <strong>superior al 96 %</strong>.</li>
+          <li>Contribuí a reducir un <strong>60 %</strong> las derivaciones al equipo de nivel 2 y un <strong>50 %</strong> las consultas escaladas a Help Desk.</li>
+          <li>Seleccionado como <strong>tutor durante 3 semanas</strong> para formar a nuevas incorporaciones.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="job"><h3>Especialista de soporte técnico · Dell</h3><span class="when">03/2023 – 06/2023 · Casablanca</span></div>
+        <ul>
+          <li>Diagnóstico de hardware en equipos Dell para identificar los componentes defectuosos y gestionar su sustitución.</li>
+          <li>Coordinación de técnicos especializados para las reparaciones en las instalaciones del cliente.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="job"><h3>Desarrollador web en prácticas · Royal Air Maroc</h3><span class="when">10/2022 – 02/2023 · Casablanca</span></div>
+        <ul>
+          <li>Plataforma de fidelización para agencias de viajes con <strong>React y Node.js</strong>: acumulación de puntos según los billetes vendidos y canje por recompensas.</li>
+          <li>Panel de administración para aceptar o rechazar altas de agencias y cargar ventas, y área para que cada agencia consulte sus puntos.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="stack">
+    <div class="wrap">
+      <h2>Stack</h2>
+      <div class="stack">
+        <div class="card"><h3>IA y automatización</h3><p>LLMs · MCP / FastMCP · Agentes de IA · n8n</p></div>
+        <div class="card"><h3>Lenguajes</h3><p>Python · Java · C++ · C · SQL</p></div>
+        <div class="card"><h3>Cloud y DevOps</h3><p>Docker · Git · AWS (en formación)</p></div>
+        <div class="card"><h3>Bases de datos</h3><p>Cloud Firestore (NoSQL) · MySQL</p></div>
+        <div class="card"><h3>Web</h3><p>React · Node.js · REST APIs</p></div>
+        <div class="card"><h3>Redes, IoT y protocolos</h3><p>Home Assistant · Arduino · WebSockets · Cisco</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="formacion">
+    <div class="wrap">
+      <h2>Formación</h2>
+      <article class="card">
+        <div class="job"><h3>Máster en IA, Cloud Computing &amp; DevOps · PontIA</h3><span class="when">10/2026 – actualidad</span></div>
+      </article>
+      <article class="card">
+        <div class="job"><h3>Máster en Desarrollo de Software, especialidad IoT · Universidad de Granada</h3><span class="when">09/2025 – 09/2026</span></div>
+        <p class="sub" style="margin:6px 0 0">Nota 8,13/10</p>
+      </article>
+      <article class="card">
+        <div class="job"><h3>Grado en Informática y Matemáticas · Universidad Hassan II</h3><span class="when">09/2018 – 07/2022</span></div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer id="contacto">
+  <div class="wrap">
+    <h2>Contacto</h2>
+    <p>Busco mi primera oportunidad como ingeniero de IA junior. Escríbeme o échale un vistazo a mi código.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:RafaelCorreoGR@proton.me">RafaelCorreoGR@proton.me</a>
+      <a class="btn" href="https://www.linkedin.com/in/rafael-bahij" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/RafaelEnGranada" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p style="margin-top:22px">© 2026 Rafael B.</p>
+  </div>
+</footer>
+
+<script>
+  var root = document.documentElement;
+  document.getElementById("theme").addEventListener("click", function () {
+    var t = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", t);
+    try { localStorage.setItem("theme", t); } catch (e) {}
+  });
+</script>
+</body>
+</html>
