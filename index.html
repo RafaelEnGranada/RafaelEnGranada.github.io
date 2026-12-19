@@ -69,15 +69,19 @@
   .hero { padding: 84px 0 56px; }
   .hero h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); line-height: 1.1; margin-bottom: 8px; letter-spacing: -.02em; }
   .grad { background: linear-gradient(135deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-  .hero-grid { display: flex; align-items: center; gap: 44px; }
-  .hero-text { flex: 1; min-width: 0; }
+  .hero-grid { display: grid; grid-template-columns: 1fr auto; column-gap: 44px; align-items: start; }
+  .hero-text { display: contents; }
   .avatar {
-    width: 220px; height: 220px; border-radius: 50%; object-fit: cover; flex-shrink: 0;
+    grid-column: 2; grid-row: 1 / span 6; align-self: center;
+    width: 220px; height: 220px; border-radius: 50%; object-fit: cover;
     border: 3px solid var(--accent); box-shadow: 0 0 0 6px var(--chip), 0 12px 40px rgba(0,0,0,.35);
   }
   @media (max-width: 720px) {
-    .hero-grid { flex-direction: column-reverse; align-items: flex-start; gap: 24px; }
-    .avatar { width: 150px; height: 150px; }
+    .hero-grid { column-gap: 16px; }
+    .avatar { grid-row: 1 / span 2; align-self: start; width: 96px; height: 96px; border-width: 2px; box-shadow: 0 0 0 4px var(--chip); }
+    .hero-text > :nth-child(n+3) { grid-column: 1 / -1; }
+    .hero h1 { font-size: 2rem; }
+    .hero .role { font-size: 1.05rem; }
   }
   .hero .role { font-size: 1.25rem; color: var(--muted); margin-bottom: 20px; }
   .hero p.lead { font-size: 1.05rem; color: var(--muted); max-width: 680px; margin-bottom: 12px; }
