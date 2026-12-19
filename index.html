@@ -69,6 +69,16 @@
   .hero { padding: 84px 0 56px; }
   .hero h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); line-height: 1.1; margin-bottom: 8px; letter-spacing: -.02em; }
   .grad { background: linear-gradient(135deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .hero-grid { display: flex; align-items: center; gap: 44px; }
+  .hero-text { flex: 1; min-width: 0; }
+  .avatar {
+    width: 220px; height: 220px; border-radius: 50%; object-fit: cover; flex-shrink: 0;
+    border: 3px solid var(--accent); box-shadow: 0 0 0 6px var(--chip), 0 12px 40px rgba(0,0,0,.35);
+  }
+  @media (max-width: 720px) {
+    .hero-grid { flex-direction: column-reverse; align-items: flex-start; gap: 24px; }
+    .avatar { width: 150px; height: 150px; }
+  }
   .hero .role { font-size: 1.25rem; color: var(--muted); margin-bottom: 20px; }
   .hero p.lead { font-size: 1.05rem; color: var(--muted); max-width: 680px; margin-bottom: 12px; }
   .hero p.lead strong { color: var(--text); }
@@ -129,6 +139,8 @@
 
 <main id="top">
   <div class="wrap hero">
+   <div class="hero-grid">
+    <div class="hero-text">
     <h1>Hola, soy <span class="grad">Rafael</span></h1>
     <p class="role">Ingeniero de IA junior · Cloud &amp; DevOps</p>
     <p class="lead">
@@ -146,6 +158,9 @@
     <div class="chips">
       <span class="chip">Python</span><span class="chip">LLMs</span><span class="chip">MCP</span><span class="chip">n8n</span><span class="chip">Docker</span><span class="chip">Cloud Firestore</span>
     </div>
+    </div>
+    <img class="avatar" src="foto.jpg" alt="Foto de Rafael" width="220" height="220">
+   </div>
   </div>
 
   <section id="sobre-mi" class="about">
